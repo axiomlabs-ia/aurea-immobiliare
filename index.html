@@ -10,7 +10,7 @@
 <link rel="icon" href="img/aurea-simbolo.png">
 <!-- BOZZA 25/11/2026, stile Aurea (cobalto, nero, bianco; barra cobalto come nelle scritte dei video). Testi del 20/11 con il nome Aurea al posto di iHouse.
      BOZZA 20/11/2026. Testi scritti da Claude per riserva (Argon fermo): da far riscrivere ad Argon.
-     Segnaposto da sostituire: numero WhatsApp, link regolamento, informativa privacy, P.IVA, invio del modulo. -->
+     Segnaposto da sostituire: link regolamento, informativa privacy, P.IVA, invio del modulo. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -123,7 +123,6 @@ legend{font-size:15px;font-weight:500;margin-bottom:10px}
 .consenso input{width:20px;height:20px;accent-color:var(--cobalto);margin-top:2px}
 .invio{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
 .invio .bottone{margin-top:0}
-.wa{display:inline-flex;align-items:center;min-height:44px;font-size:15px;color:var(--bianco);text-decoration:none;border-bottom:1px solid var(--linea);padding-bottom:2px}
 .grazie{display:none;padding:28px;border:1px solid var(--linea);border-radius:var(--r);background:var(--nero-2);margin-top:30px}
 .grazie h3{font:400 30px/1.1 var(--serif)}
 .grazie p{color:var(--grigio);margin-top:10px}
@@ -478,7 +477,6 @@ footer nav a,.indirizzo a,.nota a{display:inline-flex;align-items:center;min-hei
         <input class="trappola" name="sito" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="invio">
           <button class="bottone" type="submit">Richiamatemi</button>
-          <a class="wa" href="#" data-segnaposto="numero WhatsApp">Preferisci WhatsApp?</a>
         </div>
         <span class="errore" id="e-invio"></span>
       </form>
