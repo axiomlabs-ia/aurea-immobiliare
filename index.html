@@ -521,10 +521,9 @@ const Aurea = (() => {
   try { p = localStorage.getItem('aurea-p') || ''; if (!p) { p = Math.random().toString(36).slice(2, 12); localStorage.setItem('aurea-p', p); nuova = true; } } catch (_) {}
   // Apps Script risponde {ok:true|false} leggibile (text/plain evita il preflight). Successo solo se ok:true;
   // senza ENDPOINT, errore di rete, risposta illeggibile o oltre 15 secondi: errore, e la persona può riprovare.
-  // La stessa richiesta va anche al gestionale (gestionale.aureaimmobiliareroma.it, sezione Richieste), subito.
+  // Le stesse richieste e visite vanno anche al gestionale (gestionale.aureaimmobiliareroma.it, sezione Richieste), subito.
   // Non blocca niente: se il gestionale non risponde, la mail parte lo stesso.
   const gestionale = dati => {
-    if (dati.tipo === 'visita') return;
     try { fetch(GESTIONALE, {method: 'POST', keepalive: true, headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(Object.assign({v, p}, dati))}).catch(() => {}); } catch (_) {}
   };
   const invia = async dati => {
